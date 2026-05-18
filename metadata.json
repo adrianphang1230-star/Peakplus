@@ -1,0 +1,6 @@
+{
+  "name": "Adrian Store",
+  "description": "A modern, trending tech products online store with a sleek design and smooth animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
